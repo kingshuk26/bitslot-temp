@@ -183,7 +183,7 @@ function buildSeedData() {
         day: today,
         machineId: 2,
         hour: 15,
-        name: 'Manoj B',
+        name: 'Gagan L ',
         room: 'Rm 205',
         block: 'Boys Hostel A',
         mode: 'Normal Wash (60m)',
@@ -223,7 +223,7 @@ function buildSeedData() {
       {
         id: 'act-2',
         time: '02:05 PM',
-        text: 'Sneha P started wash on Machine 2. Next: Manoj B (03:00 PM).',
+        text: 'Sneha P started wash on Machine 2. Next: Gagan L  (03:00 PM).',
       },
       {
         id: 'act-3',
